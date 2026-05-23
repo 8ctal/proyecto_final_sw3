@@ -1,0 +1,17 @@
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/dto/LoginRequest.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/config/SecurityConfig.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/service/AuthServiceImpl.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/repository/UsuarioRepository.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/exception/InvalidTokenException.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/controller/AuthController.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/util/JwtUtils.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/model/Usuario.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/config/DataSeeder.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/dto/TokenValidationResponse.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/api/ApiErrorResponse.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/config/OpenApiConfig.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/AuthServiceApplication.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/service/AuthService.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/exception/InvalidCredentialsException.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/controller/GlobalExceptionHandler.java
+/home/lain/Documentos/proyecto-s3/auth-service/src/main/java/co/edu/authservice/dto/LoginResponse.java
